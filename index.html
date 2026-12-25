@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SoulFlame — Política de Privacidad y Términos de Uso</title>
+  <style>
+    :root {
+      --bg: #0F172A;
+      --card: #1E293B;
+      --accent: #00F0FF;
+      --accent-soft: #38BDF8;
+      --text: #E2E8F0;
+      --muted: #94A3B8;
+      --warn: #FACC15;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 20px 14px 48px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    .container {
+      max-width: 840px;
+      margin: 0 auto;
+    }
+    header {
+      text-align: center;
+      margin-bottom: 22px;
+    }
+    h1 {
+      margin: 0;
+      color: var(--accent);
+      letter-spacing: 1.5px;
+      font-size: 1.95rem;
+    }
+    .subtitle {
+      color: var(--muted);
+      font-size: 0.92rem;
+      margin-top: 6px;
+    }
+    nav {
+      display: flex;
+      gap: 10px;
+      justify-content: center;
+      margin: 18px 0 24px;
+      flex-wrap: wrap;
+    }
+    nav a {
+      text-decoration: none;
+      background: var(--card);
+      color: var(--accent-soft);
+      border: 1px solid #334155;
+      padding: 10px 16px;
+      border-radius: 12px;
+      font-weight: 700;
+      font-size: 0.9rem;
+    }
+    nav a:hover {
+      border-color: var(--accent);
+      color: #FFFFFF;
+    }
+    section {
+      background: var(--card);
+      border-radius: 16px;
+      padding: 22px 20px;
+      margin-bottom: 20px;
+      border: 1px solid #243147;
+    }
+    h2 {
+      margin-top: 0;
+      color: var(--accent);
+      font-size: 1.35rem;
+      border-bottom: 1px solid #334155;
+      padding-bottom: 10px;
+    }
+    h3 {
+      color: var(--accent-soft);
+      font-size: 1.02rem;
+      margin: 18px 0 6px;
+    }
+    ul {
+      padding-left: 20px;
+      margin: 8px 0;
+    }
+    li { margin-bottom: 9px; }
+    .aviso {
+      background: #0F172A;
+      border-left: 4px solid var(--warn);
+      padding: 12px 14px;
+      border-radius: 10px;
+      font-size: 0.94rem;
+      margin: 12px 0;
+    }
+    code {
+      background: #0F172A;
+      padding: 2px 6px;
+      border-radius: 6px;
+      font-size: 0.9em;
+      color: var(--accent-soft);
+    }
+    a.link {
+      color: var(--accent-soft);
+      word-break: break-word;
+    }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.85rem;
+      margin-top: 28px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>SOULFLAME</h1>
+      <div class="subtitle">Documentación Legal y Soporte • Última actualización: 25 de diciembre de 2026</div>
+      <nav>
+        <a href="#privacidad">Política de Privacidad</a>
+        <a href="#terminos">Términos y Condiciones</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+    </header>
+
+    <section id="privacidad">
+      <h2>Política de Privacidad</h2>
+      <p>
+        <strong>SoulFlame</strong> (identificador de paquete <code>com.soulflame.app</code>) es una aplicación móvil de evaluación física y herramientas de entrenamiento desarrollada y operada a título personal por <strong>Marcelo Esteban Sanchez Farias</strong>. Esta Política de Privacidad explica qué datos trata la aplicación, cómo se procesan los permisos del dispositivo y qué servicios de terceros participan en su funcionamiento.
+      </p>
+
+      <h3>1. Datos ingresados por el usuario y almacenamiento local</h3>
+      <p>
+        Para calcular métricas físicas, exigencias biomecánicas, gasto calórico estimado y nivel de Ki, la aplicación permite ingresar información como apodo o nombre, edad, peso corporal, estatura, marcas de pruebas físicas, rutinas de series, temporizadores, resúmenes temporales de entrenamiento y configuraciones de visores.
+      </p>
+      <p>
+        <strong>Almacenamiento 100 % local:</strong> SoulFlame no requiere crear cuentas ni iniciar sesión, y el desarrollador no opera servidores propios para almacenar tus datos. Toda la información que ingresas se guarda exclusivamente en el almacenamiento interno de tu dispositivo (<code>SharedPreferences</code>). Si tienes activada la copia de seguridad automática del sistema operativo Android, el propio sistema podría respaldar dichas preferencias locales según la configuración privada de tu cuenta de Google. El desarrollador nunca accede, recopila, vende ni transfiere tus marcas físicas ni tus datos personales.
+      </p>
+
+      <h3>2. Permisos del dispositivo y uso exacto</h3>
+      <ul>
+        <li>
+          <strong>Ubicación precisa y servicio en primer plano (GPS):</strong> Se solicita únicamente cuando inicias manualmente una prueba o sesión con GPS (Carrera 400m, Test de Cooper, Fondo Continuo o modo Entrenar). La aplicación utiliza los sensores del dispositivo y los servicios de ubicación de Google Play Services para calcular distancia, tiempo, velocidad, ritmo y calorías, incluso con la pantalla bloqueada mediante una notificación visible. Las coordenadas GPS se procesan únicamente en memoria temporal (RAM) durante la actividad; <strong>SoulFlame no almacena mapas, rutas ni coordenadas geográficas exactas en el dispositivo ni las envía a servidores del desarrollador</strong>. Al finalizar, solo se guarda de forma local el resumen numérico de la sesión.
+        </li>
+        <li>
+          <strong>Micrófono:</strong> Se utiliza únicamente cuando activas voluntariamente la detención por voz en cronómetros/pruebas o la calibración de voz en Ajustes. La aplicación analiza en tiempo real la intensidad de sonido (nivel de decibelios/RMS) en la memoria del dispositivo para detectar el umbral configurado. <strong>SoulFlame no graba archivos de audio, no transcribe conversaciones ni transmite sonido fuera del dispositivo.</strong>
+        </li>
+        <li>
+          <strong>Cámara y galería multimedia:</strong> Se utilizan únicamente cuando eliges tomar una fotografía o seleccionar una imagen o video propio dentro del módulo Visor para superponer la animación de Ki y guardar el video MP4 resultante en tu dispositivo (<code>Movies/SoulFlame</code>). Todo el procesamiento audiovisual ocurre de manera local.
+        </li>
+        <li>
+          <strong>Notificaciones y bloqueo parcial de suspensión:</strong> Se emplean exclusivamente para mantener activo el seguimiento GPS en primer plano y mostrar el progreso de la sesión en curso en la barra de notificaciones.
+        </li>
+        <li>
+          <strong>Acceso a Internet y estado de red:</strong> Se utilizan para cargar anuncios bonificados opcionales, gestionar el formulario de consentimiento de privacidad (UMP) y abrir enlaces legales en el navegador cuando el usuario lo solicita.
+        </li>
+      </ul>
+
+      <h3>3. Publicidad y servicios de terceros (Google AdMob y UMP)</h3>
+      <p>
+        SoulFlame integra <strong>Google Mobile Ads (AdMob)</strong> y <strong>Google User Messaging Platform (UMP)</strong> para ofrecer anuncios bonificados voluntarios (como desbloqueos cosméticos, mejoras o recargas virtuales del visor).
+      </p>
+      <p>
+        Para entregar anuncios, medir su rendimiento y prevenir fraude o tráfico inválido, el SDK de Google Mobile Ads puede recopilar y procesar datos técnicos como el ID de publicidad de Android (<code>AD_ID</code>), dirección IP (ubicación aproximada), información del dispositivo, diagnósticos de rendimiento e interacciones con anuncios, transmitidos de forma cifrada mediante HTTPS.
+      </p>
+      <p>
+        En las regiones donde la normativa lo exige (como el Espacio Económico Europeo, Reino Unido y Suiza), la aplicación muestra un formulario de consentimiento (UMP) y habilita el botón <strong>Privacidad de anuncios</strong> dentro de <strong>Ajustes</strong> para revisar o revocar preferencias en cualquier momento. Además, puedes restablecer o limitar la personalización del ID de publicidad desde los ajustes de privacidad de tu dispositivo Android.
+      </p>
+      <p>
+        Puedes consultar cómo Google procesa estos datos en:
+        <br>• Política de Privacidad de Google: <a class="link" href="https://policies.google.com/privacy" target="_blank" rel="noopener">https://policies.google.com/privacy</a>
+        <br>• Uso de datos en aplicaciones de socios de Google: <a class="link" href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">https://policies.google.com/technologies/partner-sites</a>
+      </p>
+
+      <h3>4. Menores de edad</h3>
+      <p>
+        SoulFlame está dirigida a personas de <strong>13 años o más</strong>. No está diseñada ni orientada a menores de 13 años, y el desarrollador no recopila conscientemente datos personales de niños menores de esa edad. Si eres padre, madre o tutor legal y crees que un menor de 13 años ha utilizado la aplicación, puedes eliminar todos los datos locales directamente desde el dispositivo o escribir a <a class="link" href="mailto:soulflame.app@gmail.com">soulflame.app@gmail.com</a>.
+      </p>
+
+      <h3>5. Control y eliminación de datos</h3>
+      <p>
+        Al no existir cuentas en servidor, conservas el control total sobre tu información en tu propio dispositivo. Puedes modificar tu perfil en cualquier momento desde <strong>Ajustes</strong>, borrar marcas individuales o eliminar todos los datos almacenados mediante <strong>Ajustes → Resetear cuenta de fábrica</strong> o desinstalando la aplicación.
+      </p>
+
+      <h3>6. Cambios a esta política</h3>
+      <p>
+        Esta Política de Privacidad podrá actualizarse cuando SoulFlame incorpore nuevas funciones (por ejemplo, perfiles en línea, sincronización en la nube o compras integradas). Toda actualización se publicará en esta misma página indicando la nueva fecha de vigencia.
+      </p>
+    </section>
+
+    <section id="terminos">
+      <h2>Términos y Condiciones de Uso</h2>
+
+      <h3>1. Aceptación y requisitos de edad</h3>
+      <p>
+        Al descargar, instalar o utilizar SoulFlame, declaras tener al menos <strong>13 años de edad</strong> y aceptas estos Términos y Condiciones junto con la Política de Privacidad. Si tienes entre 13 y 17 años, debes utilizar la aplicación con el conocimiento y autorización de tu padre, madre o tutor legal. Si no estás de acuerdo con estas condiciones, debes dejar de usar la aplicación.
+      </p>
+
+      <h3>2. Descargo de responsabilidad médica y de actividad física</h3>
+      <div class="aviso">
+        <strong>Aviso importante de seguridad:</strong> SoulFlame es una herramienta recreativa de autoevaluación física y apoyo al entrenamiento. <strong>No constituye asesoramiento médico, diagnóstico clínico ni prescripción de salud.</strong>
+      </div>
+      <p>
+        Las pruebas y ejercicios incluidos (sprints, carreras de resistencia, saltos explosivos, ejercicios de calistenia, posturas invertidas, isométricos y ejercicios con mochila de lastre) implican esfuerzo físico intenso y conllevan riesgo inherente de lesión si se ejecutan con técnica deficiente, en entornos inseguros o existiendo condiciones médicas previas.
+      </p>
+      <p>
+        Eres el único responsable de verificar tu aptitud física, consultar a un profesional de la salud ante cualquier duda o molestia, realizar calentamiento adecuado y entrenar en un lugar seguro. En la máxima medida permitida por la ley aplicable, <strong>Marcelo Esteban Sanchez Farias</strong> no será responsable por lesiones, accidentes, daños físicos o pérdidas materiales derivados del uso o mal uso de la aplicación.
+      </p>
+
+      <h3>3. Anuncios bonificados, elementos virtuales y módulos avanzados</h3>
+      <p>
+        SoulFlame ofrece herramientas gratuitas, anuncios bonificados opcionales para desbloquear mejoras estéticas o recargas virtuales del módulo Visor, y funciones avanzadas de acceso restringido. Todos los puntajes, rangos, niveles de Ki y elementos del visor son virtuales, no tienen valor monetario real y no son transferibles. El desarrollador se reserva el derecho de ajustar fórmulas, baremos, funciones o disponibilidad en futuras actualizaciones.
+      </p>
+
+      <h3>4. Contenido generado por el usuario</h3>
+      <p>
+        Eres el único responsable de las fotografías y videos que selecciones o captures dentro del módulo Visor, así como de respetar los derechos de imagen de terceros y las normas de cualquier red social o plataforma donde decidas compartir el video exportado.
+      </p>
+
+      <h3>5. Propiedad intelectual y disponibilidad del servicio</h3>
+      <p>
+        El código fuente, diseño, cálculos, textos, gráficos y elementos originales de SoulFlame pertenecen a <strong>Marcelo Esteban Sanchez Farias</strong>. La aplicación se proporciona "tal cual" y "según disponibilidad", sin garantías de ausencia total de errores técnicos o de precisión absoluta de los sensores del dispositivo (como GPS o micrófono), los cuales dependen del hardware y entorno del usuario.
+      </p>
+
+      <h3>6. Legislación aplicable</h3>
+      <p>
+        Estos Términos se rigen por las leyes de la República de Chile, sin perjuicio de las normas imperativas de protección al consumidor que resulten aplicables en el país de residencia del usuario.
+      </p>
+    </section>
+
+    <section id="contacto">
+      <h2>Contacto y Soporte</h2>
+      <p>
+        Titular y desarrollador: <strong>Marcelo Esteban Sanchez Farias</strong>
+        <br>Correo de soporte y privacidad: <strong><a class="link" href="mailto:soulflame.app@gmail.com">soulflame.app@gmail.com</a></strong>
+      </p>
+    </section>
+
+    <footer>
+      © 2026 Marcelo Esteban Sanchez Farias — SoulFlame
+    </footer>
+  </div>
+</body>
+</html>
